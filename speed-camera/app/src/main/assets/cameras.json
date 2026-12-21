@@ -1,0 +1,1009 @@
+{
+ "source": "NZ Transport Agency Waka Kotahi",
+ "updated": "2026-10-01",
+ "cameras": [
+  {
+   "suburb": "Kaiwaka",
+   "name": "State Highway 1",
+   "type": "SPOT",
+   "lat": -36.178429,
+   "lon": 174.44949
+  },
+  {
+   "suburb": "Kamo",
+   "name": "State Highway 1",
+   "type": "SPOT",
+   "lat": -35.650547,
+   "lon": 174.295622
+  },
+  {
+   "suburb": "Kawakawa",
+   "name": "State Highway 1",
+   "type": "SPOT",
+   "lat": -35.373223,
+   "lon": 174.049951
+  },
+  {
+   "suburb": "Albany",
+   "name": "Dairy Flat Highway and Oteha Valley Road",
+   "type": "RED_LIGHT",
+   "lat": -36.726608,
+   "lon": 174.69771
+  },
+  {
+   "suburb": "Albany",
+   "name": "Albany Expressway and Mercari Way",
+   "type": "RED_LIGHT",
+   "lat": -36.733279,
+   "lon": 174.707517
+  },
+  {
+   "suburb": "Ardmore",
+   "name": "Papakura-Clevedon Road",
+   "type": "SPOT",
+   "lat": -37.04245,
+   "lon": 174.978749
+  },
+  {
+   "suburb": "Auckland CBD",
+   "name": "Newton Road and Symonds Street",
+   "type": "RED_LIGHT",
+   "lat": -36.863567,
+   "lon": 174.760372
+  },
+  {
+   "suburb": "Auckland CBD",
+   "name": "Union Street and Nelson Street",
+   "type": "RED_LIGHT",
+   "lat": -36.854033,
+   "lon": 174.757917
+  },
+  {
+   "suburb": "Auckland CBD",
+   "name": "Hobson Street and Cook Street",
+   "type": "RED_LIGHT",
+   "lat": -36.85127,
+   "lon": 174.760078
+  },
+  {
+   "suburb": "Avondale",
+   "name": "New North Road and Blockhouse Bay Road",
+   "type": "RED_LIGHT",
+   "lat": -36.896632,
+   "lon": 174.701437
+  },
+  {
+   "suburb": "Bombay",
+   "name": "Mill Road",
+   "type": "SPOT",
+   "lat": -37.194201,
+   "lon": 174.975693
+  },
+  {
+   "suburb": "Bucklands Beach",
+   "name": "Pakuranga Road and Aviemore Drive",
+   "type": "RED_LIGHT",
+   "lat": -36.897582,
+   "lon": 174.905981
+  },
+  {
+   "suburb": "Coatesville",
+   "name": "Coatesville Riverhead Highway",
+   "type": "SPOT",
+   "lat": -36.737975,
+   "lon": 174.62161
+  },
+  {
+   "suburb": "Dairy Flat",
+   "name": "Dairy Flat Highway",
+   "type": "SPOT",
+   "lat": -36.630709,
+   "lon": 174.65541
+  },
+  {
+   "suburb": "Dome Valley",
+   "name": "State Highway 1",
+   "type": "SPOT",
+   "lat": -36.351715,
+   "lon": 174.595823
+  },
+  {
+   "suburb": "East Tamaki",
+   "name": "Te Irirangi Drive and Smales Road",
+   "type": "RED_LIGHT",
+   "lat": -36.941756,
+   "lon": 174.908678
+  },
+  {
+   "suburb": "Ellerslie",
+   "name": "Main Highway and Great South Road",
+   "type": "RED_LIGHT",
+   "lat": -36.894302,
+   "lon": 174.79942
+  },
+  {
+   "suburb": "Flat Bush",
+   "name": "Te Irirangi Drive and Accent Drive NB",
+   "type": "RED_LIGHT",
+   "lat": -36.95459,
+   "lon": 174.904907
+  },
+  {
+   "suburb": "Glen Eden",
+   "name": "West Coast Road",
+   "type": "SPOT",
+   "lat": -36.909197,
+   "lon": 174.636851
+  },
+  {
+   "suburb": "Glenbrook",
+   "name": "Glenbrook-Waiuku Road",
+   "type": "SPOT",
+   "lat": -37.225973,
+   "lon": 174.749171
+  },
+  {
+   "suburb": "Glenfield",
+   "name": "Glenfield Road and Kaipatiki Road",
+   "type": "RED_LIGHT",
+   "lat": -36.782463,
+   "lon": 174.720762
+  },
+  {
+   "suburb": "Golflands",
+   "name": "Ti Rakau Drive and Te Irirangi Drive",
+   "type": "RED_LIGHT",
+   "lat": -36.92879,
+   "lon": 174.91201
+  },
+  {
+   "suburb": "Golflands",
+   "name": "Botany Road and Ti Rakau Drive",
+   "type": "RED_LIGHT",
+   "lat": -36.928403,
+   "lon": 174.912799
+  },
+  {
+   "suburb": "Grey Lynn",
+   "name": "Great North Road",
+   "type": "SPOT",
+   "lat": -36.867017,
+   "lon": 174.739946
+  },
+  {
+   "suburb": "Grey Lynn",
+   "name": "Ponsonby Road and Karangahape Road",
+   "type": "RED_LIGHT",
+   "lat": -36.859408,
+   "lon": 174.752392
+  },
+  {
+   "suburb": "Half Moon Bay",
+   "name": "Pakuranga Road and Pidgeon Mountain Road",
+   "type": "RED_LIGHT",
+   "lat": -36.899183,
+   "lon": 174.90189
+  },
+  {
+   "suburb": "Henderson",
+   "name": "Great North Road",
+   "type": "SPOT",
+   "lat": -36.879898,
+   "lon": 174.636452
+  },
+  {
+   "suburb": "Henderson",
+   "name": "Lincoln Road and Pomaria Road",
+   "type": "RED_LIGHT",
+   "lat": -36.86235,
+   "lon": 174.629207
+  },
+  {
+   "suburb": "Henderson Valley",
+   "name": "Candia Road",
+   "type": "SPOT",
+   "lat": -36.890585,
+   "lon": 174.594277
+  },
+  {
+   "suburb": "Hillsborough",
+   "name": "Hillsborough Road",
+   "type": "SPOT",
+   "lat": -36.923741,
+   "lon": 174.752784
+  },
+  {
+   "suburb": "Karaka",
+   "name": "Linwood Road",
+   "type": "SPOT",
+   "lat": -37.106792,
+   "lon": 174.852024
+  },
+  {
+   "suburb": "Karioitahi",
+   "name": "Awhitu Road",
+   "type": "SPOT",
+   "lat": -37.229079,
+   "lon": 174.701605
+  },
+  {
+   "suburb": "Kingseat",
+   "name": "McKenzie Road",
+   "type": "SPOT",
+   "lat": -37.137479,
+   "lon": 174.787539
+  },
+  {
+   "suburb": "Kumeu",
+   "name": "Old North Road",
+   "type": "SPOT",
+   "lat": -36.777229,
+   "lon": 174.577123
+  },
+  {
+   "suburb": "Lucas Heights",
+   "name": "Dairy Flat Highway",
+   "type": "SPOT",
+   "lat": -36.717224,
+   "lon": 174.677066
+  },
+  {
+   "suburb": "Mangere",
+   "name": "Massey Road",
+   "type": "SPOT",
+   "lat": -36.977466,
+   "lon": 174.803271
+  },
+  {
+   "suburb": "Mangere East",
+   "name": "Buckland Road and Massey Road",
+   "type": "RED_LIGHT",
+   "lat": -36.96834,
+   "lon": 174.822548
+  },
+  {
+   "suburb": "Manukau City",
+   "name": "Lambie Drive and Manukau Station Road",
+   "type": "RED_LIGHT",
+   "lat": -36.994796,
+   "lon": 174.874225
+  },
+  {
+   "suburb": "Manukau City",
+   "name": "Wiri Station Road and Lambie Drive Road",
+   "type": "RED_LIGHT",
+   "lat": -36.997461,
+   "lon": 174.876164
+  },
+  {
+   "suburb": "Manukau City",
+   "name": "Great South Road and Cavendish Drive - S000085",
+   "type": "RED_LIGHT",
+   "lat": -36.98732,
+   "lon": 174.881609
+  },
+  {
+   "suburb": "Manukau City",
+   "name": "Great South Road and Te Irirangi Drive - S000086",
+   "type": "RED_LIGHT",
+   "lat": -36.9864,
+   "lon": 174.881137
+  },
+  {
+   "suburb": "Manukau City",
+   "name": "Great South Road and Reagan Road",
+   "type": "RED_LIGHT",
+   "lat": -36.981192,
+   "lon": 174.877436
+  },
+  {
+   "suburb": "New Lynn",
+   "name": "Great North Road",
+   "type": "SPOT",
+   "lat": -36.909355,
+   "lon": 174.667928
+  },
+  {
+   "suburb": "New Lynn",
+   "name": "Rata Street",
+   "type": "SPOT",
+   "lat": -36.905635,
+   "lon": 174.679308
+  },
+  {
+   "suburb": "New Windsor",
+   "name": "Waterview Tunnel - S000060",
+   "type": "SPOT",
+   "lat": -36.884067,
+   "lon": 174.702845
+  },
+  {
+   "suburb": "New Windsor",
+   "name": "Waterview Tunnel - S000061",
+   "type": "SPOT",
+   "lat": -36.884064,
+   "lon": 174.702864
+  },
+  {
+   "suburb": "New Windsor",
+   "name": "Waterview Tunnel - S000062",
+   "type": "SPOT",
+   "lat": -36.884061,
+   "lon": 174.702905
+  },
+  {
+   "suburb": "New Windsor",
+   "name": "Waterview Tunnel - S000063",
+   "type": "SPOT",
+   "lat": -36.88129,
+   "lon": 174.702715
+  },
+  {
+   "suburb": "New Windsor",
+   "name": "Waterview Tunnel - S000064",
+   "type": "SPOT",
+   "lat": -36.881292,
+   "lon": 174.702692
+  },
+  {
+   "suburb": "New Windsor",
+   "name": "Waterview Tunnel - S000065",
+   "type": "SPOT",
+   "lat": -36.881293,
+   "lon": 174.702651
+  },
+  {
+   "suburb": "Ōrākei",
+   "name": "Ngapipi Road",
+   "type": "SPOT",
+   "lat": -36.856564,
+   "lon": 174.810317
+  },
+  {
+   "suburb": "Ōtāhuhu",
+   "name": "Great South Road",
+   "type": "SPOT",
+   "lat": -36.954398,
+   "lon": 174.848658
+  },
+  {
+   "suburb": "Ōtara",
+   "name": "East Tamaki Road and Bairds Road",
+   "type": "RED_LIGHT",
+   "lat": -36.962319,
+   "lon": 174.874408
+  },
+  {
+   "suburb": "Ōtara",
+   "name": "East Tamaki Road and Ōtara Road",
+   "type": "RED_LIGHT",
+   "lat": -36.962802,
+   "lon": 174.870127
+  },
+  {
+   "suburb": "Papatoetoe",
+   "name": "Cavendish Drive and Lambie Drive",
+   "type": "RED_LIGHT",
+   "lat": -36.98931,
+   "lon": 174.874047
+  },
+  {
+   "suburb": "Papatoetoe",
+   "name": "Princes Street and Church Street",
+   "type": "RED_LIGHT",
+   "lat": -36.940175,
+   "lon": 174.846025
+  },
+  {
+   "suburb": "Papatoetoe",
+   "name": "Great South Road and East Tamaki Road",
+   "type": "RED_LIGHT",
+   "lat": -36.968302,
+   "lon": 174.85959
+  },
+  {
+   "suburb": "Parnell",
+   "name": "Tamaki Drive",
+   "type": "SPOT",
+   "lat": -36.847725,
+   "lon": 174.788837
+  },
+  {
+   "suburb": "Patumahoe",
+   "name": "Ostrich Road",
+   "type": "SPOT",
+   "lat": -37.155965,
+   "lon": 174.858779
+  },
+  {
+   "suburb": "Red Beach",
+   "name": "Hibiscus Coast Highway and Millwater Parkway",
+   "type": "RED_LIGHT",
+   "lat": -36.613,
+   "lon": 174.684843
+  },
+  {
+   "suburb": "Remuera",
+   "name": "Green Lane East and Ascot Avenue",
+   "type": "RED_LIGHT",
+   "lat": -36.886705,
+   "lon": 174.800701
+  },
+  {
+   "suburb": "Sandringham",
+   "name": "Balmoral Road and Sandringham Road",
+   "type": "RED_LIGHT",
+   "lat": -36.885416,
+   "lon": 174.738868
+  },
+  {
+   "suburb": "Takapuna",
+   "name": "Esmonde Road and Fred Thomas Drive",
+   "type": "RED_LIGHT",
+   "lat": -36.796787,
+   "lon": 174.765623
+  },
+  {
+   "suburb": "Te Atatū South",
+   "name": "Te Atatū Road and McLeod Road",
+   "type": "RED_LIGHT",
+   "lat": -36.876589,
+   "lon": 174.646708
+  },
+  {
+   "suburb": "Tōtara Park",
+   "name": "Murphys Road",
+   "type": "SPOT",
+   "lat": -36.986409,
+   "lon": 174.919524
+  },
+  {
+   "suburb": "Tōtara Park",
+   "name": "Mill Road",
+   "type": "SPOT",
+   "lat": -36.999782,
+   "lon": 174.925266
+  },
+  {
+   "suburb": "Waitakere",
+   "name": "Waitakere Road",
+   "type": "SPOT",
+   "lat": -36.844857,
+   "lon": 174.545163
+  },
+  {
+   "suburb": "Waiuku",
+   "name": "Waiuku Road - S000004",
+   "type": "SPOT",
+   "lat": -37.250099,
+   "lon": 174.7613433
+  },
+  {
+   "suburb": "Waiuku",
+   "name": "Waiuku Road - S000074",
+   "type": "SPOT",
+   "lat": -37.217674,
+   "lon": 174.789431
+  },
+  {
+   "suburb": "Wattle Downs",
+   "name": "Mahia Road",
+   "type": "SPOT",
+   "lat": -37.038829,
+   "lon": 174.886099
+  },
+  {
+   "suburb": "Wellsford",
+   "name": "State Highway 1",
+   "type": "SPOT",
+   "lat": -36.316471,
+   "lon": 174.538782
+  },
+  {
+   "suburb": "Windsor Park",
+   "name": "East Coast Road and Constellation Drive",
+   "type": "RED_LIGHT",
+   "lat": -36.74437,
+   "lon": 174.73952
+  },
+  {
+   "suburb": "Cambridge",
+   "name": "Cambridge Road",
+   "type": "SPOT",
+   "lat": -37.932033,
+   "lon": 175.429783
+  },
+  {
+   "suburb": "Maramarua",
+   "name": "State Highway 2",
+   "type": "SPOT",
+   "lat": -37.246016,
+   "lon": 175.202307
+  },
+  {
+   "suburb": "Ōtorohanga",
+   "name": "Ōtorohanga Road",
+   "type": "SPOT",
+   "lat": -38.161434,
+   "lon": 175.267588
+  },
+  {
+   "suburb": "Raglan",
+   "name": "State Highway 23",
+   "type": "SPOT",
+   "lat": -37.834477,
+   "lon": 174.92249
+  },
+  {
+   "suburb": "Te Poi",
+   "name": "State Highway 29",
+   "type": "SPOT",
+   "lat": -37.882904,
+   "lon": 175.902772
+  },
+  {
+   "suburb": "Waihi",
+   "name": "State Highway 2",
+   "type": "SPOT",
+   "lat": -37.401722,
+   "lon": 175.816673
+  },
+  {
+   "suburb": "Waikino",
+   "name": "State Highway 2",
+   "type": "SPOT",
+   "lat": -37.411936,
+   "lon": 175.778087
+  },
+  {
+   "suburb": "Mokoia",
+   "name": "State Highway 3",
+   "type": "SPOT",
+   "lat": -39.629086,
+   "lon": 174.373697
+  },
+  {
+   "suburb": "Tiakitahuna",
+   "name": "State Highway 56",
+   "type": "SPOT",
+   "lat": -40.405355,
+   "lon": 175.494354
+  },
+  {
+   "suburb": "Aotea",
+   "name": "Whitford Brown Avenue",
+   "type": "SPOT",
+   "lat": -41.122463,
+   "lon": 174.858308
+  },
+  {
+   "suburb": "Gracefield",
+   "name": "Wainuiomata Road",
+   "type": "SPOT",
+   "lat": -41.243898,
+   "lon": 174.92317
+  },
+  {
+   "suburb": "Korokoro",
+   "name": "State Highway 2 – Hutt Road",
+   "type": "SPOT",
+   "lat": -41.22535,
+   "lon": 174.853939
+  },
+  {
+   "suburb": "Lower Hutt",
+   "name": "Wainui Road",
+   "type": "SPOT",
+   "lat": -41.227978,
+   "lon": 174.916309
+  },
+  {
+   "suburb": "Ngāuranga",
+   "name": "State Highway 1",
+   "type": "SPOT",
+   "lat": -41.234247,
+   "lon": 174.807244
+  },
+  {
+   "suburb": "Te Aro",
+   "name": "State Highway 1 - Karo Drive",
+   "type": "RED_LIGHT",
+   "lat": -41.296281,
+   "lon": 174.772107
+  },
+  {
+   "suburb": "Thorndon",
+   "name": "State Highway 1",
+   "type": "SPOT",
+   "lat": -41.272157,
+   "lon": 174.777341
+  },
+  {
+   "suburb": "Springston",
+   "name": "Leeston Road",
+   "type": "SPOT",
+   "lat": -43.660227,
+   "lon": 172.419931
+  },
+  {
+   "suburb": "Sydenham",
+   "name": "Moorhouse Avenue and Madras Street",
+   "type": "RED_LIGHT",
+   "lat": -43.539746,
+   "lon": 172.642046
+  },
+  {
+   "suburb": "Sydenham",
+   "name": "Moorhouse Avenue and Manchester Street",
+   "type": "RED_LIGHT",
+   "lat": -43.539749,
+   "lon": 172.639199
+  },
+  {
+   "suburb": "Temuka",
+   "name": "State Highway 1",
+   "type": "SPOT",
+   "lat": -44.258444,
+   "lon": 171.273039
+  },
+  {
+   "suburb": "Dunedin",
+   "name": "Dunedin Southern Motorway",
+   "type": "SPOT",
+   "lat": -45.902138,
+   "lon": 170.448715
+  },
+  {
+   "suburb": "Dunedin Central",
+   "name": "MacLaggan Street",
+   "type": "SPOT",
+   "lat": -45.877703,
+   "lon": 170.498166
+  },
+  {
+   "suburb": "South Dunedin",
+   "name": "King Edward Street",
+   "type": "SPOT",
+   "lat": -45.89058,
+   "lon": 170.496126
+  },
+  {
+   "suburb": "Oamaru",
+   "name": "Wansbeck Street",
+   "type": "SPOT",
+   "lat": -45.102103,
+   "lon": 170.952438
+  },
+  {
+   "suburb": "Southland",
+   "name": "Ōtātara Road",
+   "type": "SPOT",
+   "lat": -46.402449,
+   "lon": 168.298669
+  }
+ ],
+ "zones": [
+  {
+   "name": "Kaitaia-Awaroa Road",
+   "a": {
+    "lat": -35.129266,
+    "lon": 173.250308
+   },
+   "b": {
+    "lat": -35.154492,
+    "lon": 173.230805
+   },
+   "lengthM": 3505,
+   "limits": [
+    60,
+    80
+   ]
+  },
+  {
+   "name": "Kaitaia-Awaroa Road",
+   "a": {
+    "lat": -35.160727,
+    "lon": 173.211722
+   },
+   "b": {
+    "lat": -35.171628,
+    "lon": 173.159826
+   },
+   "lengthM": 5178,
+   "limits": [
+    60,
+    80
+   ]
+  },
+  {
+   "name": "Kahikatea Flat Road",
+   "a": {
+    "lat": -36.640449,
+    "lon": 174.56368
+   },
+   "b": {
+    "lat": -36.643284,
+    "lon": 174.630991
+   },
+   "lengthM": 6720,
+   "limits": [
+    80
+   ]
+  },
+  {
+   "name": "Pine Valley Road",
+   "a": {
+    "lat": -36.632863,
+    "lon": 174.617711
+   },
+   "b": {
+    "lat": -36.625896,
+    "lon": 174.648477
+   },
+   "lengthM": 2884,
+   "limits": [
+    80
+   ]
+  },
+  {
+   "name": "Glenbrook Road West",
+   "a": {
+    "lat": -37.174995,
+    "lon": 174.788905
+   },
+   "b": {
+    "lat": -37.18885,
+    "lon": 174.766415
+   },
+   "lengthM": 2711,
+   "limits": [
+    80
+   ]
+  },
+  {
+   "name": "Glenbrook Road East",
+   "a": {
+    "lat": -37.167035,
+    "lon": 174.80991
+   },
+   "b": {
+    "lat": -37.143145,
+    "lon": 174.874993
+   },
+   "lengthM": 6566,
+   "limits": [
+    80
+   ]
+  },
+  {
+   "name": "East Coast Road",
+   "a": {
+    "lat": -36.67532,
+    "lon": 174.686719
+   },
+   "b": {
+    "lat": -36.693997,
+    "lon": 174.707689
+   },
+   "lengthM": 3045,
+   "limits": [
+    80
+   ]
+  },
+  {
+   "name": "Whitford Road",
+   "a": {
+    "lat": -36.922722,
+    "lon": 174.933333
+   },
+   "b": {
+    "lat": -36.944883,
+    "lon": 174.959249
+   },
+   "lengthM": 4179,
+   "limits": [
+    60
+   ]
+  },
+  {
+   "name": "Matakana Road",
+   "a": {
+    "lat": -36.381615,
+    "lon": 174.662691
+   },
+   "b": {
+    "lat": -36.367671,
+    "lon": 174.707154
+   },
+   "lengthM": 4889,
+   "limits": [
+    80
+   ]
+  },
+  {
+   "name": "State Highway 2, Matata",
+   "a": {
+    "lat": -37.835069,
+    "lon": 176.598276
+   },
+   "b": {
+    "lat": -37.878361,
+    "lon": 176.727478
+   },
+   "lengthM": 12490,
+   "limits": [
+    100
+   ]
+  },
+  {
+   "name": "State Highway 5, Tumunui",
+   "a": {
+    "lat": -38.180347,
+    "lon": 176.250107
+   },
+   "b": {
+    "lat": -38.30378,
+    "lon": 176.368684
+   },
+   "lengthM": 18442,
+   "limits": [
+    100
+   ]
+  },
+  {
+   "name": "State Highway 2, Pokeno",
+   "a": {
+    "lat": -37.227051,
+    "lon": 175.025594
+   },
+   "b": {
+    "lat": -37.216642,
+    "lon": 175.094803
+   },
+   "lengthM": 6783,
+   "limits": [
+    90
+   ]
+  },
+  {
+   "name": "State Highway 26, Hamilton to Morrinsville",
+   "a": {
+    "lat": -37.672783,
+    "lon": 175.480668
+   },
+   "b": {
+    "lat": -37.77999,
+    "lon": 175.39682
+   },
+   "lengthM": 14672,
+   "limits": [
+    100
+   ]
+  },
+  {
+   "name": "State Highway 2, Te Hauke to Pakipaki",
+   "a": {
+    "lat": -39.70015,
+    "lon": 176.793465
+   },
+   "b": {
+    "lat": -39.776213,
+    "lon": 176.686639
+   },
+   "lengthM": 12718,
+   "limits": [
+    100
+   ]
+  },
+  {
+   "name": "State Highway 1, Hunterville to Bulls",
+   "a": {
+    "lat": -40.168537,
+    "lon": 175.391248
+   },
+   "b": {
+    "lat": -39.954857,
+    "lon": 175.561941
+   },
+   "lengthM": 30865,
+   "limits": [
+    50,
+    100
+   ]
+  },
+  {
+   "name": "State Highway 1, Sanson to Foxton",
+   "a": {
+    "lat": -40.226727,
+    "lon": 175.418006
+   },
+   "b": {
+    "lat": -40.451241,
+    "lon": 175.294572
+   },
+   "lengthM": 27412,
+   "limits": [
+    100
+   ]
+  },
+  {
+   "name": "State Highway 2, Upper Hutt",
+   "a": {
+    "lat": -41.106998,
+    "lon": 175.09801
+   },
+   "b": {
+    "lat": -41.090378,
+    "lon": 175.138224
+   },
+   "lengthM": 4083,
+   "limits": [
+    50,
+    70,
+    80
+   ]
+  },
+  {
+   "name": "State Highway 8, Tekapo",
+   "a": {
+    "lat": -44.0009,
+    "lon": 170.440569
+   },
+   "b": {
+    "lat": -44.184029,
+    "lon": 170.30985
+   },
+   "lengthM": 25515,
+   "limits": [
+    100
+   ]
+  },
+  {
+   "name": "State Highway 8, Twizel",
+   "a": {
+    "lat": -44.193461,
+    "lon": 170.121531
+   },
+   "b": {
+    "lat": -44.23826,
+    "lon": 170.116404
+   },
+   "lengthM": 5008,
+   "limits": [
+    100
+   ]
+  },
+  {
+   "name": "State Highway 1, Allanton to Waihola",
+   "a": {
+    "lat": -45.923585,
+    "lon": 170.254716
+   },
+   "b": {
+    "lat": -46.020909,
+    "lon": 170.098582
+   },
+   "lengthM": 16653,
+   "limits": [
+    50,
+    100
+   ]
+  },
+  {
+   "name": "State Highway 6, Kingston",
+   "a": {
+    "lat": -45.339624,
+    "lon": 168.722512
+   },
+   "b": {
+    "lat": -45.619053,
+    "lon": 168.461423
+   },
+   "lengthM": 45742,
+   "limits": [
+    80,
+    100
+   ]
+  }
+ ]
+}

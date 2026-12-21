@@ -1,0 +1,6 @@
+<resources>
+    <style name="Theme.SpeedAlert" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/background</item>
+    </style>
+    <color name="background">#0B0F1A</color>
+</resources>
