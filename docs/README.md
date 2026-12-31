@@ -112,6 +112,7 @@ acceptable before you submit.
 docs/
 ├── index.html            all page content
 ├── .nojekyll             publish the files as they are on GitHub Pages
+├── side-eye/privacy/     privacy policy for the Side Eye Android app (linked from Google Play, keep the address)
 ├── assets/img/           portrait, LinkedIn card photo and link preview (og.jpg)
 ├── assets/css/styles.css design tokens (light and dark), layout and components
 └── assets/js/
