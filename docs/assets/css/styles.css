@@ -427,7 +427,9 @@ cite { font-style: italic; }
 .hero--flat .hero__map::before { content: none; }
 
 /* ---------------- sections ---------------- */
-.section { position: relative; padding-block: var(--section-pad); border-top: 1px solid var(--rule); }
+/* The CV sheet starts tilted in 3D, which makes it wider than the screen. Without the
+   clip, touch tablets lay the whole page out at that width and push the menu off screen. */
+.section { position: relative; padding-block: var(--section-pad); border-top: 1px solid var(--rule); overflow-x: clip; }
 .section--sunk { background: var(--paper-sunk); }
 
 .section-head {
@@ -967,7 +969,7 @@ cite { font-style: italic; }
 /* ---------------- footer ---------------- */
 .footer { padding-block: clamp(56px, 8vw, 96px) calc(28px + env(safe-area-inset-bottom, 0px)); border-top: 1px solid var(--rule); overflow: hidden; }
 .footer__big {
-  font-size: clamp(3rem, 12.4vw, 11.5rem); font-weight: 800; font-stretch: 125%;
+  font-size: clamp(2.4rem, 12.4vw, 11.5rem); font-weight: 800; font-stretch: 125%;
   line-height: 0.82; letter-spacing: -0.05em; text-transform: uppercase; white-space: nowrap;
   color: transparent; -webkit-text-stroke: 1.2px var(--rule-strong);
   transition: color 0.6s var(--ease-out);
@@ -1006,6 +1008,8 @@ cite { font-style: italic; }
   .journal > .entry:last-child { grid-column: span 6; }
   .case__meta { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .map-label__name { display: none; }
+  .sheet__head { grid-template-columns: minmax(0, 1fr); }
+  .sheet__contact { text-align: left; }
 }
 
 @media (max-width: 900px) {
@@ -1030,6 +1034,14 @@ cite { font-style: italic; }
   .ledger__area { grid-column: 1 / -1; }
   .ledger__row p:last-child { grid-column: 1 / -1; }
   .ledger__label { display: block; }
+}
+
+@media (min-width: 761px) and (max-width: 900px) {
+  /* Tablets: keep the long words inside their columns. */
+  .route-steps { gap: 20px; }
+  .route-steps h4 { font-size: 1.0625rem; font-stretch: 100%; }
+  .case-index a { grid-template-columns: 36px minmax(0, 4fr) minmax(0, 6fr) auto; }
+  .case-index--live a { grid-template-columns: 36px minmax(0, 4fr) minmax(0, 5fr) 11rem; }
 }
 
 @media (max-width: 760px) {
@@ -1073,8 +1085,6 @@ cite { font-style: italic; }
   .entry { min-height: 300px; }
   .entry__cta { opacity: 1; transform: none; }
   .entry__top .entry__course { opacity: 0; }
-  .sheet__head { grid-template-columns: minmax(0, 1fr); }
-  .sheet__contact { text-align: left; }
   .sheet__skills { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .sheet__refs { grid-template-columns: minmax(0, 1fr); }
   .channels li { grid-template-columns: minmax(0, 1fr) auto; }
@@ -1090,6 +1100,7 @@ cite { font-style: italic; }
 @media (max-width: 420px) {
   .hero__cta .btn { flex: 1 1 auto; }
   .sheet__skills { grid-template-columns: minmax(0, 1fr); }
+  .sheet__line { flex-wrap: wrap; gap: 0 16px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
